@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROMYK Ice Cream</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.2.19/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body class="bg-white text-gray-800 antialiased overflow-x-hidden">
+
+    <header class="bg-white sticky top-0 z-50 group" tabindex="0">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 h-24 flex items-center justify-between">
+
+            <div class="flex items-center">
+                <img src="logo (1).png" alt="ROMYK Logo" class="h-7 object-contain">
+            </div>
+
+            <nav class="hidden lg:flex items-center space-x-10 font-medium text-gray-800 text-base">
+                <a href="#" class="text-pink-400 transition-colors">Home</a>
+                <a href="#" class="hover:text-pink-400 transition-colors">About</a>
+                <a href="#" class="hover:text-pink-400 transition-colors">Icecream</a>
+                <a href="#" class="hover:text-pink-400 transition-colors">Services</a>
+                <a href="#" class="hover:text-pink-400 transition-colors">Blog</a>
+                <a href="#" class="hover:text-pink-400 transition-colors">Contact Us</a>
+            </nav>
+
+            <div class="hidden lg:flex items-center space-x-8 font-medium text-gray-800">
+                <a href="#" class="flex items-center gap-2 hover:text-pink-400 transition-colors">
+                    <span>Login</span>
+                    <span class="text-lg leading-none"><i class="fa-solid fa-user"></i></span>
+                </a>
+                <button class="hover:text-pink-400 transition-colors focus:outline-none text-lg leading-none">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+            </div>
+
+            <button
+                class="lg:hidden border border-gray-300 px-3 py-1.5 rounded text-gray-600 text-xl font-bold focus:outline-none">
+                ☰
+            </button>
+        </div>
+
+        <div
+            class="hidden group-focus-within:block lg:hidden bg-white border-t border-gray-100 px-6 py-6 space-y-4 shadow-xl absolute w-full left-0 z-50">
+            <a href="#" class="block text-pink-400 font-semibold text-lg">Home</a>
+            <a href="#" class="block text-gray-700 font-medium text-lg hover:text-pink-400">About</a>
+            <a href="#" class="block text-gray-700 font-medium text-lg hover:text-pink-400">Icecream</a>
+            <a href="#" class="block text-gray-700 font-medium text-lg hover:text-pink-400">Services</a>
+            <a href="#" class="block text-gray-700 font-medium text-lg hover:text-pink-400">Blog</a>
+            <a href="#" class="block text-gray-700 font-medium text-lg hover:text-pink-400">Contact Us</a>
+            <hr class="border-gray-100 my-2">
+            <a href="#" class="flex items-center gap-2 text-gray-700 font-medium text-lg hover:text-pink-400">
+                <span class="text-base"><i class="fa-solid fa-user"></i></span> Login
+            </a>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="relative min-h-screen flex items-center overflow-hidden">
+
+            <div class="hidden lg:block absolute -top-12 -left-24 w-64 h-64 bg-pink-100 rounded-full opacity-60"></div>
+
+            <div
+                class="max-w-7xl mx-auto px-6 lg:px-12 w-full pt-6 pb-16 lg:py-0 grid grid-cols-1 lg:grid-cols-2 gap-8 items-center relative z-10">
+
+                <div class="flex flex-col items-start justify-center order-1">
+                    <h1
+                        class="text-5xl sm:text-7xl lg:text-8xl font-bold text-gray-900 leading-none tracking-tight mb-4 lg:mb-6">
+                        Ice <br class="hidden lg:block">Cream
+                    </h1>
+                    <p class="text-gray-600 text-base sm:text-lg max-w-md mb-8 lg:mb-10 leading-relaxed">
+                        It is a long established fact that a reader will be distracted by the readable content of a page
+                        when looking at its layout. The point of using Lorem
+                    </p>
+                    <a href="#"
+                        class="inline-block bg-pink-400 text-white font-medium text-base px-10 py-3.5 rounded shadow-sm hover:bg-pink-500 transition-all text-center">
+                        Order Now
+                    </a>
+
+                    <div class="hidden lg:flex items-center space-x-6 mt-16 text-base font-bold">
+                        <span class="text-pink-400 cursor-pointer">01</span>
+                        <span class="text-gray-900 cursor-pointer hover:text-pink-400 transition-colors">02</span>
+                        <span class="text-gray-900 cursor-pointer hover:text-pink-400 transition-colors">03</span>
+                        <span class="text-gray-900 cursor-pointer hover:text-pink-400 transition-colors">04</span>
+                    </div>
+                </div>
+
+                <div class="relative flex justify-center items-center order-2 py-6 lg:py-0">
+                    <div class="hidden lg:block absolute right-4 bg-pink-400 rounded-full -z-10"
+                        style="width: 440px; height: 440px;"></div>
+                    <div class="hidden lg:block absolute -right-24 bg-yellow-50 rounded-full -z-20"
+                        style="width: 320px; height: 420px;"></div>
+
+                    <img src="banner-img.png" alt="Strawberry Ice Cream"
+                        class="w-full max-w-sm sm:max-w-md lg:max-w-xl object-contain relative z-10">
+                </div>
+
+                <div class="flex lg:hidden items-center space-x-6 order-3 justify-start text-base font-bold mt-4">
+                    <span class="text-pink-400">01</span>
+                    <span class="text-gray-900">02</span>
+                    <span class="text-gray-900">03</span>
+                    <span class="text-gray-900">04</span>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="bg-white py-16 lg:py-28 overflow-hidden">
+            <div class="max-w-7xl mx-auto px-6 lg:px-12 grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+
+                <div class="flex justify-center items-center order-2 lg:order-1 relative mt-8 lg:mt-0">
+                    <div class="relative max-w-sm sm:max-w-md lg:max-w-lg w-full">
+                        <img src="about-img.png" alt="About Ice Cream Cup" class="w-full object-contain relative z-10">
+                    </div>
+                </div>
+
+                <div class="flex flex-col items-start order-1 lg:order-2">
+
+                    <div class="flex items-center space-x-4 mb-6 lg:mb-8 w-full justify-start">
+                        <h2
+                            class="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 tracking-tight leading-tight">
+                            About Icecream
+                        </h2>
+                        <span class="hidden lg:inline-block w-16 h-1 bg-pink-400 rounded-full mt-3"></span>
+                    </div>
+
+                    <p class="text-gray-600 text-base sm:text-lg mb-8 lg:mb-10 leading-relaxed max-w-xl">
+                        Consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                        Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+                        consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore
+                        euconsectetur adipiscing esequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
+                        cillum dolore eu
+                    </p>
+
+                    <a href="#"
+                        class="inline-block bg-pink-400 text-white font-medium text-base px-10 py-3.5 rounded shadow-sm hover:bg-pink-500 transition-all text-center">
+                        Read More
+                    </a>
+                </div>
+
+            </div>
+        </section>
+        <section class="bg-white py-16 lg:py-24">
+            <div class="max-w-7xl mx-auto px-6 lg:px-12">
+
+                <div
+                    class="flex flex-col items-center lg:flex-row lg:items-center lg:space-x-4 mb-3 lg:mb-2 justify-center lg:justify-start">
+                    <h2
+                        class="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 tracking-tight text-center lg:text-left">
+                        Our Featured Ice Cream
+                    </h2>
+                    <span class="hidden lg:inline-block w-16 h-1 bg-pink-200 rounded-full mt-4"></span>
+                </div>
+
+                <p class="text-gray-500 text-sm sm:text-base text-center lg:text-left mb-12 lg:mb-16">
+                    tempor incididunt ut labore et dolore magna aliqua
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-10">
+
+                    <div
+                        class="bg-white rounded-lg shadow-md hover:shadow-xl transition-shadow overflow-hidden flex flex-col">
+                        <div
+                            class="bg-gray-50 pt-12 pb-14 px-6 flex justify-center items-center relative min-h-[260px]">
+                            <img src="img-1.png" alt="Strawberry Ice Cream Combo"
+                                class="h-40 object-contain hover:scale-105 transition-transform duration-300">
+                        </div>
+                        <div class="bg-white px-6 pb-8 text-center relative flex-hidden pt-10">
+                            <div
+                                class="absolute -top-7 left-1/2 transform -translate-x-1/2 bg-white rounded-full w-14 h-14 flex items-center justify-center shadow-md border border-gray-50">
+                                <span class="text-gray-900 font-extrabold italic text-lg">$10</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-800 mb-5">Strawberry Ice Cream</h3>
+                            <a href="#"
+                                class="inline-block border border-pink-300 text-pink-400 font-medium text-sm px-8 py-2.5 rounded-full hover:bg-pink-400 hover:text-white transition-colors">
+                                Add To Cart
+                            </a>
+                        </div>
+                    </div>
+
+                    <div
+                        class="bg-white rounded-lg shadow-md hover:shadow-xl transition-shadow overflow-hidden flex flex-col">
+                        <div
+                            class="bg-gray-50 pt-12 pb-14 px-6 flex justify-center items-center relative min-h-[260px]">
+                            <img src="img-2.png" alt="Strawberry Ice Cream Cone"
+                                class="h-40 object-contain hover:scale-105 transition-transform duration-300">
+                        </div>
+                        <div class="bg-white px-6 pb-8 text-center relative flex-hidden pt-10">
+                            <div
+                                class="absolute -top-7 left-1/2 transform -translate-x-1/2 bg-white rounded-full w-14 h-14 flex items-center justify-center shadow-md border border-gray-50">
+                                <span class="text-gray-900 font-extrabold italic text-lg">$10</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-800 mb-5">Strawberry Ice Cream</h3>
+                            <a href="#"
+                                class="inline-block border border-pink-300 text-pink-400 font-medium text-sm px-8 py-2.5 rounded-full hover:bg-pink-400 hover:text-white transition-colors">
+                                Add To Cart
+                            </a>
+                        </div>
+                    </div>
+
+                    <div
+                        class="bg-white rounded-lg shadow-md hover:shadow-xl transition-shadow overflow-hidden flex flex-col">
+                        <div
+                            class="bg-gray-50 pt-12 pb-14 px-6 flex justify-center items-center relative min-h-[260px]">
+                            <img src="img-1.png" alt="Strawberry Ice Cream Cup"
+                                class="h-40 object-contain hover:scale-105 transition-transform duration-300">
+                        </div>
+                        <div class="bg-white px-6 pb-8 text-center relative flex-hidden pt-10">
+                            <div
+                                class="absolute -top-7 left-1/2 transform -translate-x-1/2 bg-white rounded-full w-14 h-14 flex items-center justify-center shadow-md border border-gray-50">
+                                <span class="text-gray-900 font-extrabold italic text-lg">$10</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-800 mb-5">Strawberry Ice Cream</h3>
+                            <a href="#"
+                                class="inline-block border border-pink-300 text-pink-400 font-medium text-sm px-8 py-2.5 rounded-full hover:bg-pink-400 hover:text-white transition-colors">
+                                Add To Cart
+                            </a>
+                        </div>
+                    </div>
+
+                    <div
+                        class="bg-white rounded-lg shadow-md hover:shadow-xl transition-shadow overflow-hidden flex flex-col">
+                        <div
+                            class="bg-gray-50 pt-12 pb-14 px-6 flex justify-center items-center relative min-h-[260px]">
+                            <img src="img-3.png" alt="Vanilla Ice Cream Ball"
+                                class="h-40 object-contain hover:scale-105 transition-transform duration-300">
+                        </div>
+                        <div class="bg-white px-6 pb-8 text-center relative flex-hidden pt-10">
+                            <div
+                                class="absolute -top-7 left-1/2 transform -translate-x-1/2 bg-white rounded-full w-14 h-14 flex items-center justify-center shadow-md border border-gray-50">
+                                <span class="text-gray-900 font-extrabold italic text-lg">$10</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-800 mb-5">Strawberry Ice Cream</h3>
+                            <a href="#"
+                                class="inline-block border border-pink-300 text-pink-400 font-medium text-sm px-8 py-2.5 rounded-full hover:bg-pink-400 hover:text-white transition-colors">
+                                Add To Cart
+                            </a>
+                        </div>
+                    </div>
+
+                    <div
+                        class="bg-white rounded-lg shadow-md hover:shadow-xl transition-shadow overflow-hidden flex flex-col">
+                        <div
+                            class="bg-gray-50 pt-12 pb-14 px-6 flex justify-center items-center relative min-h-[260px]">
+                            <img src="img-4.png" alt="Chocolate Ice Cream Bowl"
+                                class="h-40 object-contain hover:scale-105 transition-transform duration-300">
+                        </div>
+                        <div class="bg-white px-6 pb-8 text-center relative flex-hidden pt-10">
+                            <div
+                                class="absolute -top-7 left-1/2 transform -translate-x-1/2 bg-white rounded-full w-14 h-14 flex items-center justify-center shadow-md border border-gray-50">
+                                <span class="text-gray-900 font-extrabold italic text-lg">$10</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-800 mb-5">Strawberry Ice Cream</h3>
+                            <a href="#"
+                                class="inline-block border border-pink-300 text-pink-400 font-medium text-sm px-8 py-2.5 rounded-full hover:bg-pink-400 hover:text-white transition-colors">
+                                Add To Cart
+                            </a>
+                        </div>
+                    </div>
+
+                    <div
+                        class="bg-white rounded-lg shadow-md hover:shadow-xl transition-shadow overflow-hidden flex flex-col">
+                        <div
+                            class="bg-gray-50 pt-12 pb-14 px-6 flex justify-center items-center relative min-h-[260px]">
+                            <img src="img-5.png" alt="Strawberry Ice Cream Single Ball"
+                                class="h-40 object-contain hover:scale-105 transition-transform duration-300">
+                        </div>
+                        <div class="bg-white px-6 pb-8 text-center relative flex-hidden pt-10">
+                            <div
+                                class="absolute -top-7 left-1/2 transform -translate-x-1/2 bg-white rounded-full w-14 h-14 flex items-center justify-center shadow-md border border-gray-50">
+                                <span class="text-gray-900 font-extrabold italic text-lg">$10</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-800 mb-5">Strawberry Ice Cream</h3>
+                            <a href="#"
+                                class="inline-block border border-pink-300 text-pink-400 font-medium text-sm px-8 py-2.5 rounded-full hover:bg-pink-400 hover:text-white transition-colors">
+                                Add To Cart
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="mt-14 lg:mt-16 text-center">
+                    <a href="#"
+                        class="inline-block bg-pink-400 text-white font-medium text-base px-12 py-3.5 rounded shadow-sm hover:bg-pink-500 transition-all">
+                        See More
+                    </a>
+                </div>
+
+            </div>
+        </section>
+        <section class="bg-white py-16 lg:py-24">
+            <div class="max-w-7xl mx-auto px-6 lg:px-12">
+
+                <div
+                    class="flex flex-col items-center lg:flex-row lg:items-center lg:space-x-4 mb-3 lg:mb-2 justify-center lg:justify-start">
+                    <h2
+                        class="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 tracking-tight text-center lg:text-left">
+                        Our Ice Cream Services
+                    </h2>
+                    <span class="hidden lg:inline-block w-16 h-1 bg-pink-200 rounded-full mt-4"></span>
+                </div>
+
+                <p class="text-gray-500 text-sm sm:text-base text-center lg:text-left mb-12 lg:mb-16">
+                    tempor incididunt ut labore et dolore magna aliqua
+                </p>
+
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-8">
+
+                    <div class="border border-pink-200 rounded-sm p-6 sm:p-8 bg-white transition-all hover:shadow-md">
+                        <div class="flex items-center space-x-4 mb-4">
+                            <div class="text-pink-400 flex-shrink-0">
+                                <i class="fa-solid fa-ice-cream"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-800">Cookies Ice Cream</h3>
+                        </div>
+                        <p class="text-gray-600 text-sm sm:text-base leading-relaxed">
+                            commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum
+                            dolore eu fat
+                        </p>
+                    </div>
+
+                    <div class="border border-pink-200 rounded-sm p-6 sm:p-8 bg-white transition-all hover:shadow-md">
+                        <div class="flex items-center space-x-4 mb-4">
+                            <div class="text-pink-400 flex-shrink-0">
+                                <i class="fa-solid fa-ice-cream"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-800">Cookies Ice Cream</h3>
+                        </div>
+                        <p class="text-gray-600 text-sm sm:text-base leading-relaxed">
+                            commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum
+                            dolore eu fat
+                        </p>
+                    </div>
+
+                    <div class="border border-pink-200 rounded-sm p-6 sm:p-8 bg-white transition-all hover:shadow-md">
+                        <div class="flex items-center space-x-4 mb-4">
+                            <div class="text-pink-400 flex-shrink-0">
+                                <i class="fa-solid fa-ice-cream"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-800">Cookies Ice Cream</h3>
+                        </div>
+                        <p class="text-gray-600 text-sm sm:text-base leading-relaxed">
+                            commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum
+                            dolore eu fat
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="mt-12 lg:mt-16 text-center">
+                    <a href="#"
+                        class="inline-block bg-pink-400 text-white font-medium text-base px-12 py-3.5 rounded shadow-sm hover:bg-pink-500 transition-all">
+                        Read More
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ========================================== -->
+        <!--             СЕКЦИЯ TESTIMONIAL             -->
+        <!-- ========================================== -->
+        <section class="bg-white py-20 lg:py-32 overflow-hidden">
+            <div class="max-w-5xl mx-auto px-6 relative">
+
+                <!-- Крупный заголовок секции -->
+                <h2 class="text-5xl lg:text-6xl font-bold text-gray-950 text-center mb-16 lg:mb-28 tracking-tight">
+                    Testimonial
+                </h2>
+
+                <!-- Контейнер отзывов -->
+                <div class="relative flex items-center justify-center">
+
+                    <!-- Левая декоративная кавычка (Фото 1 - увеличена) -->
+                    <span
+                        class="hidden lg:block absolute -left-40 text-[240px] font-serif text-gray-100 select-none leading-none transform -translate-y-12">
+                        “
+                    </span>
+
+                    <!-- Главная укрупненная карточка отзыва -->
+                    <div
+                        class="bg-white rounded-xl shadow-2xl border border-gray-100 pt-14 pb-28 lg:pb-36 px-8 sm:px-16 md:px-24 text-center relative max-w-4xl w-full z-10">
+
+                        <!-- Крупный текст отзыва -->
+                        <p class="text-gray-600 text-base sm:text-xl leading-relaxed mb-10">
+                            tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
+                            exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor
+                            in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur
+                            sint
+                        </p>
+
+                        <!-- Крупное имя автора -->
+                        <h3 class="text-2xl font-extrabold text-gray-900 mb-8">
+                            Marri Fen
+                        </h3>
+
+                        <!-- Фотография клиента (Крупнее, ровно по центру нижней грани, как на макете `image_90ed9a.png`) -->
+                        <div
+                            class="absolute -bottom-20 left-1/2 transform -translate-x-1/2 w-36 h-36 sm:w-44 sm:h-44 rounded-none overflow-hidden ">
+                            <img src="client-img.png" alt="Marri Fen" class="w-full h-full object-cover">
+                        </div>
+
+                        <!-- Большие стрелки навигации для ПК -->
+                        <!-- Левая стрелка -->
+                        <button
+                            class="hidden lg:flex absolute left-0 top-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-pink-400 hover:bg-pink-500 text-white w-12 h-20 items-center justify-center transition-colors focus:outline-none"
+                            aria-label="Previous testimonial">
+                            <span class="text-3xl font-light leading-none select-none">‹</span>
+                        </button>
+                        <!-- Правая стрелка -->
+                        <button
+                            class="hidden lg:flex absolute right-0 top-1/2 transform translate-x-1/2 -translate-y-1/2 bg-pink-400 hover:bg-pink-500 text-white w-12 h-20 items-center justify-center transition-colors focus:outline-none"
+                            aria-label="Next testimonial">
+                            <span class="text-3xl font-light leading-none select-none">›</span>
+                        </button>
+
+                    </div>
+
+                    <!-- Правая декоративная кавычка (Фото 1) -->
+                    <span
+                        class="hidden lg:block absolute -right-40 text-[240px] font-serif text-gray-100 select-none leading-none transform -translate-y-12">
+                        ”
+                    </span>
+
+                </div>
+
+                <!-- Укрупненные стрелки навигации для мобилок (Фото 2 - вынесены ниже фото) -->
+                <div class="flex lg:hidden justify-between items-center max-w-sm mx-auto mt-28 relative z-20 px-4">
+                    <!-- Мобильная левая стрелка -->
+                    <button
+                        class="bg-pink-400 hover:bg-pink-500 text-white w-16 h-16 flex items-center justify-center rounded-none shadow-xl transition-colors focus:outline-none"
+                        aria-label="Previous testimonial">
+                        <span class="text-3xl font-light select-none">‹</span>
+                    </button>
+                    <!-- Мобильная правая стрелка -->
+                    <button
+                        class="bg-pink-400 hover:bg-pink-500 text-white w-16 h-16 flex items-center justify-center rounded-none shadow-xl transition-colors focus:outline-none"
+                        aria-label="Next testimonial">
+                        <span class="text-3xl font-light select-none">›</span>
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+    <footer class="bg-[#161616] text-white py-16 px-6 md:px-12 lg:px-24 font-sans block clear-both w-full"
+        style="background-color: #161616 !important; color: #ffffff !important;">
+        <div class="max-w-7xl mx-auto block">
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24 mb-12" style="display: grid; gap: 3rem;">
+
+                <div class="block">
+                    <h2 class="text-3xl font-bold mb-8 pb-2 max-w-max text-white"
+                        style="color: #ffffff !important; border-bottom: 1px solid #374151; font-size: 1.875rem; font-weight: 700; margin-bottom: 2rem; padding-bottom: 0.5rem;">
+                        Contact Us
+                    </h2>
+
+                    <form class="space-y-6 block" onsubmit="event.preventDefault();">
+                        <div class="block" style="margin-bottom: 1.5rem;">
+                            <label class="block text-sm uppercase text-gray-300 mb-1"
+                                style="color: #d1d5db !important; text-transform: uppercase; font-size: 0.875rem;">Name</label>
+                            <input type="text"
+                                class="w-full bg-transparent py-2 text-white focus:outline-none transition-colors"
+                                style="width: 100%; background: transparent !important; border: none; border-bottom: 1px solid #4b5563; color: #ffffff !important; padding-top: 0.5rem; padding-bottom: 0.5rem;" />
+                        </div>
+
+                        <div class="block" style="margin-bottom: 1.5rem;">
+                            <label class="block text-sm uppercase text-gray-300 mb-1"
+                                style="color: #d1d5db !important; text-transform: uppercase; font-size: 0.875rem;">Email</label>
+                            <input type="email"
+                                class="w-full bg-transparent py-2 text-white focus:outline-none transition-colors"
+                                style="width: 100%; background: transparent !important; border: none; border-bottom: 1px solid #4b5563; color: #ffffff !important; padding-top: 0.5rem; padding-bottom: 0.5rem;" />
+                        </div>
+
+                        <div class="block" style="margin-bottom: 1.5rem;">
+                            <label class="block text-sm uppercase text-gray-300 mb-1"
+                                style="color: #d1d5db !important; text-transform: uppercase; font-size: 0.875rem;">Phone
+                                Number</label>
+                            <input type="tel"
+                                class="w-full bg-transparent py-2 text-white focus:outline-none transition-colors"
+                                style="width: 100%; background: transparent !important; border: none; border-bottom: 1px solid #4b5563; color: #ffffff !important; padding-top: 0.5rem; padding-bottom: 0.5rem;" />
+                        </div>
+
+                        <div class="block" style="margin-bottom: 1.5rem;">
+                            <label class="block text-sm uppercase text-gray-300 mb-1"
+                                style="color: #d1d5db !important; text-transform: uppercase; font-size: 0.875rem;">Message</label>
+                            <textarea rows="1"
+                                class="w-full bg-transparent py-2 text-white focus:outline-none transition-colors resize-none"
+                                style="width: 100%; background: transparent !important; border: none; border-bottom: 1px solid #4b5563; color: #ffffff !important; padding-top: 0.5rem; padding-bottom: 0.5rem; resize: none;"></textarea>
+                        </div>
+
+                        <button type="submit" class="text-white font-bold px-12 py-3 uppercase tracking-wider block"
+                            style="background-color: #fc7fbb !important; color: #ffffff !important; font-weight: 700; padding: 0.75rem 3rem; text-transform: uppercase; letter-spacing: 0.05em; border: none; cursor: pointer;">
+                            Send
+                        </button>
+                    </form>
+                </div>
+
+                <div style="display: flex; flex-direction: column; justify-content: space-between; gap: 3rem;">
+
+                    <div style="display: flex; flex-wrap: wrap; gap: 2rem; align-items: center;">
+                        <div style="display: flex; align-items: center; gap: 0.75rem; color: #ffffff !important;">
+                            <svg class="shrink-0" width="24" height="24" fill="#fc7fbb" viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+                            </svg>
+                            <span style="color: #ffffff !important;">Making this the first true</span>
+                        </div>
+
+                        <div style="display: flex; align-items: center; gap: 0.75rem; color: #ffffff !important;">
+                            <svg class="shrink-0" width="20" height="20" fill="#ffffff" viewBox="0 0 24 24">
+                                <path
+                                    d="M20.01 15.38c-1.23-.13-2.42-.54-3.5-1.21a1 1 0 0 0-1.07.09l-2.18 2.18a15.45 15.45 0 0 1-6.7-6.7l2.18-2.18a1 1 0 0 0 .09-1.07c-.67-1.08-1.08-2.27-1.21-3.5a1 1 0 0 0-1-1H4.01a1 1 0 0 0-1 1C3 16.58 13.42 21 20.01 21a1 1 0 0 0 1-1v-3.62a1 1 0 0 0-1-1z" />
+                            </svg>
+                            <span style="color: #ffffff !important;">Call : +01 1234567890</span>
+                        </div>
+
+                        <div style="display: flex; align-items: center; gap: 0.75rem; color: #ffffff !important;">
+                            <svg class="shrink-0" width="24" height="24" fill="none" stroke="#ffffff" stroke-width="2"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                            </svg>
+                            <span style="color: #ffffff !important;">Email : demo@gmail.com</span>
+                        </div>
+                    </div>
+
+                    <div class="block">
+                        <h3 class="text-xl font-medium mb-4 text-white"
+                            style="color: #ffffff !important; font-size: 1.25rem; margin-bottom: 1rem;">Newsletter</h3>
+                        <div style="display: flex; max-width: 448px; background-color: #ffffff !important;">
+                            <input type="email" placeholder="ENTER YOUR EMAIL"
+                                style="width: 100%; color: #000000 !important; background-color: #ffffff !important; padding: 0.75rem 1rem; border: none; outline: none; font-size: 0.875rem;" />
+                            <button
+                                style="background-color: #fc7fbb !important; color: #ffffff !important; font-weight: 600; padding: 0.75rem 1.5rem; text-transform: uppercase; border: none; cursor: pointer; white-space: nowrap;">
+                                Subscribe
+                            </button>
+                        </div>
+                    </div>
+
+                    <div style="display: flex; gap: 1rem;">
+                        <a href="#"
+                            style="width: 40px; height: 40px; border-radius: 50%; background-color: #ffffff !important; color: #000000 !important; display: flex; align-items: center; justify-content: center; text-decoration: none;">
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c4.56-.93 8-4.96 8-9.75z" />
+                            </svg>
+                        </a>
+                        <a href="#"
+                            style="width: 40px; height: 40px; border-radius: 50%; background-color: #ffffff !important; color: #000000 !important; display: flex; align-items: center; justify-content: center; text-decoration: none;">
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z" />
+                            </svg>
+                        </a>
+                        <a href="#"
+                            style="width: 40px; height: 40px; border-radius: 50%; background-color: #ffffff !important; color: #000000 !important; display: flex; align-items: center; justify-content: center; text-decoration: none;">
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452z" />
+                            </svg>
+                        </a>
+                        <a href="#"
+                            style="width: 40px; height: 40px; border-radius: 50%; background-color: #ffffff !important; color: #000000 !important; display: flex; align-items: center; justify-content: center; text-decoration: none;">
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324z" />
+                            </svg>
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+            <div style="border-top: 1px solid #2d3748; padding-top: 1.5rem;"></div>
+
+        </div>
+    </footer>
+</body>
+
+</html>
